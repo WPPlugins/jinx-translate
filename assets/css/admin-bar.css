@@ -1,0 +1,8 @@
+/* Admin bar language switch (Jinx Translate) */
+#wpadminbar #wp-admin-bar-jinx-admin-lang .jinx-ab-flag { display: inline-block; width: 18px; margin-right: 6px; font-size: 16px; line-height: 1; text-align: center; vertical-align: middle; }
+#wpadminbar #wp-admin-bar-jinx-admin-lang img.jinx-ab-flag { height: auto; padding: 0; }
+#wpadminbar #wp-admin-bar-jinx-admin-lang .jinx-ab-flag.dashicons { height: 18px; font: normal 18px/1 dashicons; color: inherit; }
+#wpadminbar #wp-admin-bar-jinx-admin-lang > .ab-item .ab-icon { margin-right: 6px; }
+#wpadminbar #wp-admin-bar-jinx-admin-lang .ab-submenu .ab-item { display: flex; align-items: center; min-width: 180px; }
+#wpadminbar #wp-admin-bar-jinx-admin-lang .jinx-ab-check { margin-left: auto; padding-left: 12px; }
+#wpadminbar #wp-admin-bar-jinx-admin-lang .jinx-ab-current .jinx-ab-name { font-weight: 600; }
